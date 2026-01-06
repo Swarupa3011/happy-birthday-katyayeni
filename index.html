@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Katyayeni ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Music -->
+    <audio id="birthdayMusic" loop>
+        <source src="music/song.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    
+    <!-- Background Elements -->
+    <div class="background-elements">
+        <div class="confetti-container" id="confetti"></div>
+        <div class="hearts-container" id="hearts"></div>
+        <div class="sparkles-container" id="sparkles"></div>
+    </div>
+    
+    <!-- Floating Elements -->
+    <div class="floating-elements">
+        <div class="floating-icon floating-icon-1">✨</div>
+        <div class="floating-icon floating-icon-2">🎉</div>
+        <div class="floating-icon floating-icon-3">🎁</div>
+        <div class="floating-icon floating-icon-4">🥳</div>
+        <div class="floating-icon floating-icon-5">💝</div>
+    </div>
+    
+    <!-- Balloons Container -->
+    <div class="balloons-container">
+        <div class="balloon balloon-1">🎈</div>
+        <div class="balloon balloon-2">🎈</div>
+        <div class="balloon balloon-3">🎈</div>
+        <div class="balloon balloon-4">🎈</div>
+        <div class="balloon balloon-5">🎈</div>
+        <div class="balloon balloon-6">🎈</div>
+        <div class="balloon balloon-7">🎈</div>
+        <div class="balloon balloon-8">🎈</div>
+    </div>
+    
+    <!-- Page 1: Welcome -->
+    <section id="page1" class="page active">
+        <div class="page-content">
+            <div class="celebration-main">
+                <!-- Birthday Countdown/Celebration Timer -->
+                <div class="celebration-timer">
+                    <div class="timer-text">Celebrating your special day!</div>
+                    <div class="timer-display" id="celebrationTimer">00:00:00</div>
+                </div>
+                
+                <!-- Animated Title Container -->
+                <div class="title-container">
+                    <div class="title-wrapper">
+                        <h1 class="happy-birthday-text">
+                            <span class="text-part">H</span>
+                            <span class="text-part">a</span>
+                            <span class="text-part">p</span>
+                            <span class="text-part">p</span>
+                            <span class="text-part">y</span>
+                            <span class="text-space"></span>
+                            <span class="text-part">B</span>
+                            <span class="text-part">i</span>
+                            <span class="text-part">r</span>
+                            <span class="text-part">t</span>
+                            <span class="text-part">h</span>
+                            <span class="text-part">d</span>
+                            <span class="text-part">a</span>
+                            <span class="text-part">y</span>
+                        </h1>
+                        
+                        <h2 class="celebrant-name">
+                            <span class="name-letter">K</span>
+                            <span class="name-letter">a</span>
+                            <span class="name-letter">t</span>
+                            <span class="name-letter">y</span>
+                            <span class="name-letter">a</span>
+                            <span class="name-letter">y</span>
+                            <span class="name-letter">e</span>
+                            <span class="name-letter">n</span>
+                            <span class="name-letter">i</span>
+                        </h2>
+                    </div>
+                    
+                    <div class="title-decoration">
+                        <div class="decoration-line left-line"></div>
+                        <div class="decoration-heart">❤️</div>
+                        <div class="decoration-line right-line"></div>
+                    </div>
+                </div>
+                
+                <!-- Birthday Message Card -->
+                <div class="message-card">
+                    <div class="message-card-content">
+                        <div class="message-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p class="birthday-wish">
+                            Today is all about you! May your birthday be filled with laughter, love, 
+                            and beautiful moments that create memories to cherish forever.
+                        </p>
+                        <div class="message-icon right-icon">
+                            <i class="fas fa-quote-right"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="birthday-icon">
+                        <div class="icon-wrapper">
+                            <i class="fas fa-birthday-cake"></i>
+                            <div class="icon-glow"></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Interactive Celebration Buttons -->
+                    <div class="celebration-actions">
+                        <button class="celebration-btn pop-btn" onclick="createConfettiBurst()">
+                            <i class="fas fa-party-horn"></i> Pop Confetti
+                        </button>
+                        <button class="celebration-btn heart-btn" onclick="createHeartRain()">
+                            <i class="fas fa-heart"></i> Send Love
+                        </button>
+                        <button class="celebration-btn sparkle-btn" onclick="createSparkleEffect()">
+                            <i class="fas fa-sparkles"></i> Add Sparkle
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Navigation -->
+                <div class="main-navigation">
+                    <button class="nav-button primary-btn" onclick="goToPage2()">
+                        <span class="btn-text">View Memories</span>
+                        <span class="btn-icon">
+                            <i class="fas fa-images"></i>
+                        </span>
+                    </button>
+                    
+                    <button class="nav-button secondary-btn" onclick="toggleMusic()" id="musicToggle">
+                        <span class="btn-text" id="musicText">Music On</span>
+                        <span class="btn-icon">
+                            <i class="fas fa-music"></i>
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Page 2: Horizontal Photo Gallery -->
+    <section id="page2" class="page">
+        <div class="page-content">
+            <header class="header">
+                <div class="section-header">
+                    <h1 class="section-title">Precious Memories</h1>
+                    <div class="section-subtitle">
+                        <p>Each photo holds a special memory of our beautiful moments together</p>
+                        <div class="photo-count">
+                            <i class="fas fa-camera"></i>
+                            <span>3 Special Moments</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+            
+            <!-- Horizontal Gallery -->
+            <div class="horizontal-gallery-container">
+                <div class="gallery-scroll-container">
+                    <div class="gallery-track" id="galleryTrack">
+                        <!-- All flip cards in a single row -->
+                    </div>
+                </div>
+                
+                <!-- Gallery Navigation Arrows -->
+                <button class="gallery-nav gallery-prev" onclick="scrollGallery(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="gallery-nav gallery-next" onclick="scrollGallery(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                
+                <!-- Gallery Dots Indicator -->
+                <div class="gallery-dots">
+                    <div class="gallery-dot active" data-index="0"></div>
+                    <div class="gallery-dot" data-index="1"></div>
+                    <div class="gallery-dot" data-index="2"></div>
+                </div>
+            </div>
+            
+            <!-- Message Display Area -->
+            <div class="flip-message-display" id="flipMessageDisplay">
+                <div class="message-container">
+                    <div class="message-icon">
+                        <i class="fas fa-comment-alt"></i>
+                    </div>
+                    <div class="message-text">
+                        <h3 id="flipMessageTitle">Click on a photo to read the message</h3>
+                        <p id="flipMessageContent">Flip any photo card to reveal a special birthday message!</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="gallery-navigation">
+                <button class="nav-button next-btn" onclick="goToPage3()">
+                    <span class="btn-text">Continue to Message</span>
+                    <span class="btn-icon">
+                        <i class="fas fa-envelope"></i>
+                    </span>
+                </button>
+                
+                <button class="nav-button back-btn" onclick="goBackToStart()">
+                    <span class="btn-text">Back to Celebration</span>
+                    <span class="btn-icon">
+                        <i class="fas fa-home"></i>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Page 3: Personal Message -->
+    <section id="page3" class="page">
+        <div class="page-content">
+            <header class="header">
+                <div class="section-header">
+                    <h1 class="section-title">From My Heart to Yours</h1>
+                    <div class="section-subtitle">
+                        <p>A special message for the most special person</p>
+                        <div class="message-icon-small">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                    </div>
+                </div>
+            </header>
+            
+            <div class="big-message-container">
+                <div class="message-envelope">
+                    <div class="envelope-flap"></div>
+                    <div class="big-message-card">
+                        <div class="message-header">
+                            <div class="message-date">
+                                <i class="fas fa-calendar-alt"></i>
+                                <span>Your Special Day</span>
+                            </div>
+                            <div class="message-to">
+                                <i class="fas fa-user-circle"></i>
+                                <span>For Katyayeni</span>
+                            </div>
+                        </div>
+                        
+                        <div class="message-content">
+                            <p class="full-message" id="bigMessage">
+                                My dearest Katyayeni, on this special day, I want to take a moment to tell you how truly amazing you are. Your presence in my life has been one of the greatest blessings I could ever ask for. You bring light wherever you go and joy to everyone you meet. Your kindness, compassion, and beautiful spirit make the world a better place.<br><br>
+                                You have a heart of gold that shines through in everything you do. Your generosity knows no bounds, and your ability to make everyone feel special is truly a gift. I admire your strength, your wisdom, and the way you handle every situation with grace and positivity. You inspire me to be a better person every single day.<br><br>
+                                I cherish all the memories we've created together - the laughter, the adventures, the late-night talks, and even the quiet moments. Each one is a precious gem that I hold close to my heart. You've made my life richer in so many ways, and I'm endlessly grateful for your friendship and love.<br><br>
+                                As you celebrate another year of life, I wish for you endless joy, success in all your endeavors, good health, and dreams that come true. May this year bring you everything your beautiful heart desires and more than you could ever imagine. Remember always how loved and appreciated you are.
+                            </p>
+                        </div>
+                        
+                        <div class="signature-container">
+                            <div class="signature-line">
+                                <div class="line-dot"></div>
+                                <div class="line-dot"></div>
+                                <div class="line-dot"></div>
+                            </div>
+                            <div class="signature">
+                                <p class="signature-line-1">With all my love,</p>
+                                <p class="signature-line-2">Your Best Friend</p>
+                                <div class="signature-heart">❤️</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="message-actions">
+                <button class="nav-button love-btn" onclick="createLoveEffect()">
+                    <span class="btn-text">Send Extra Love</span>
+                    <span class="btn-icon">
+                        <i class="fas fa-heart-circle-plus"></i>
+                    </span>
+                </button>
+                
+                <button class="nav-button restart-btn" onclick="goBackToStart()">
+                    <span class="btn-text">Celebrate Again</span>
+                    <span class="btn-icon">
+                        <i class="fas fa-redo"></i>
+                    </span>
+                </button>
+                
+                <button class="nav-button share-btn" onclick="shareBirthdayWish()">
+                    <span class="btn-text">Share Joy</span>
+                    <span class="btn-icon">
+                        <i class="fas fa-share-alt"></i>
+                    </span>
+                </button>
+            </div>
+            
+            <!-- Birthday Quote -->
+            <div class="birthday-quote">
+                <div class="quote-icon">
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="quote-text">"The more you praise and celebrate your life, the more there is in life to celebrate."</p>
+                <div class="quote-author">- Oprah Winfrey</div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Toast Messages -->
+    <div id="toast" class="toast"></div>
+    
+    <!-- Celebration Modal -->
+    <div class="celebration-modal" id="celebrationModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>🎉 Birthday Celebration! 🎉</h3>
+                <button class="modal-close" onclick="closeCelebrationModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-icon">
+                    <i class="fas fa-birthday-cake"></i>
+                </div>
+                <p class="modal-message">Happy Birthday Katyayeni! May your day be as wonderful as you are!</p>
+                <button class="modal-action-btn" onclick="closeCelebrationModal()">
+                    Let's Celebrate! 🎂
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Progress Indicator -->
+    <div class="progress-indicator">
+        <div class="progress-dots">
+            <div class="progress-dot active" data-page="1"></div>
+            <div class="progress-dot" data-page="2"></div>
+            <div class="progress-dot" data-page="3"></div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
